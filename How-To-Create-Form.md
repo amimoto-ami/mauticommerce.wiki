@@ -4,7 +4,7 @@ So you should make a form that using match Mauticommerce's param in Mautic.
 
 ##1:Set up Mautic form
 
-![form-edit](img/form-general.png)
+![form-edit](img/form-detail.png)
 Create new form in Mautic.
 
 ##2:Create Fields
