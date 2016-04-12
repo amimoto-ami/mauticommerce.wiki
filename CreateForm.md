@@ -17,21 +17,12 @@ So you should make a form that using following param in Mautic.
 |state|
 |order_id|
 
+##Set up Mautic form
 
+##Create Fields
 
-# How it works
+##Select field label
 
-If you already finished to set-up,You can receive WooCommerce's customer information.
+##Save
 
-![woo-order](img/woo-order.png "Order information in WooCommerce")
-If someone ordered in Woocommerce Store...
-
-![lists](img/lists.png)
-You can see customer information in Mautic.
-
-![graph](img/listgraph.png "Customer Activities.")
-
-You can see customer activities.
-
-![event](img/listdata.png "recent events")
-And can see recent events.
+##Import Mautic Form ID in Mauticommerce Plugin
